@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sarrera-ontzia - 11jaderdour@lazkaokoikastola.eus - Lazkaoko Ikastola erakundeko posta</title>
+
+    <!-- ICONO POR DEFECTO: GMAIL -->
+    <link id="favicon" rel="icon" href="https://ssl.gstatic.com/ui/v1/icons/mail/rfr/gmail.ico">
+    <meta name="application-name" content="JUllllllaaaaa">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="sidebar">
+    <h2>⚙ Panel</h2>
+    <button onclick="showHistory()">Historial</button>
+    <button onclick="openSettings()">Ajustes</button>
+    <button onclick="toggleTheme()">Cambiar Tema</button>
+    <button onclick="toggleFullscreen()">Pantalla completa</button>
+</div>
+
+<div class="main">
+    <div class="logo" id="bigName">🤬IMANOL ARRIETA🤐</div>
+
+    <div class="tab-bar" id="tabBar"></div>
+
+    <div class="top-bar">
+        <input id="urlInput" class="url-box" type="text" placeholder="Introduce una URL...">
+        <button class="go-btn" onclick="openTab()">Buscar</button>
+        <button class="profe-btn" onclick="window.location.href='https://lazkaokoikastola.saioka.eus/local/docencia/actual/index.php'">
+            Profesor
+        </button>
+    </div>
+
+    <div class="browser-area">
+        <iframe id="browserFrame" src="" frameborder="0"></iframe>
+    </div>
+</div>
+
+<div id="secretMenu">
+    <h3>Menú secreto</h3>
+    <p>Esto es solo decorativo.</p>
+</div>
+
+<!-- AJUSTES -->
+<div id="settingsMenu" class="settings">
+    <h2>Ajustes</h2>
+
+    <label>Contraseña para entrar en ajustes:</label>
+    <input id="settingsPasswordInput" type="password" placeholder="Nueva contraseña">
+
+    <label>Título de la pestaña:</label>
+    <input id="titleInput" type="text" placeholder="IMANOL ARRIETA">
+
+    <label>Nombre grande:</label>
+    <input id="bigNameInput" type="text" placeholder="JUllllllaaaaa">
+
+    <label>Nombre al lado del icono:</label>
+    <input id="appNameInput" type="text" placeholder="JUllllllaaaaa">
+
+    <label>Icono:</label>
+    <select id="iconSelect">
+        <option value="gmail">Gmail</option>
+        <option value="youtube">YouTube</option>
+        <option value="discord">Discord</option>
+    </select>
+
+    <button onclick="saveSettings()">Guardar</button>
+    <button onclick="closeSettings()">Cerrar</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
